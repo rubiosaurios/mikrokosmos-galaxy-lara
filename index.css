@@ -1,0 +1,15 @@
+/* Scrollbar personalizado Mikrokosmos */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #130924;
+}
+::-webkit-scrollbar-thumb {
+  background: #581c87;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #7e22ce;
+}
